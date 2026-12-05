@@ -1,0 +1,110 @@
+name: Run MeMo POC
+
+# Runs the full study on a GitHub-hosted runner (4 vCPU, 16 GB RAM, CPU only):
+# downloads Qwen2.5-0.5B / 1.5B, trains the memory model(s), evaluates every method,
+# commits results/ back to the repo and uploads the trained adapters as an artifact.
+
+on:
+  push:
+    branches: [main, memo-poc]
+    paths:
+      - "memo/**"
+      - "data/**"
+      - "run_all.py"
+      - "config.json"
+      - ".github/workflows/run-poc.yml"
+  workflow_dispatch:
+    inputs:
+      executive:
+        description: "Executive model: hf:<model id> or same"
+        default: "hf:Qwen/Qwen2.5-1.5B-Instruct"
+      epochs:
+        description: "Training epochs for the memory model"
+        default: "8"
+      quick:
+        description: "Questions per type (0 = all)"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: memo-poc-${{ github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      HF_HUB_DISABLE_PROGRESS_BARS: "1"
+      TOKENIZERS_PARALLELISM: "false"
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      EXECUTIVE: ${{ github.event.inputs.executive || 'hf:Qwen/Qwen2.5-1.5B-Instruct' }}
+      EPOCHS: ${{ github.event.inputs.epochs || '8' }}
+      QUICK: ${{ github.event.inputs.quick || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Cache Hugging Face models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-qwen2.5-0.5b-1.5b-instruct
+
+      - name: Install
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+
+      - name: Smoke test (tiny offline model)
+        run: |
+          python run_all.py --smoke --executive same --quick 1 --epochs 1
+          rm -rf outputs
+
+      - name: Machine info
+        run: |
+          nproc; free -h; python -c "import torch; print('torch', torch.__version__, 'threads', torch.get_num_threads())"
+
+      - name: Full study
+        run: |
+          python run_all.py --noise-study --executive "$EXECUTIVE" --epochs "$EPOCHS" --quick "$QUICK" 2>&1 | tee run_log.txt
+
+      - name: Collect results
+        if: always()
+        run: |
+          mkdir -p results
+          cp run_log.txt results/ 2>/dev/null || true
+          cp outputs/results.md outputs/results.json outputs/eval_details.jsonl results/ 2>/dev/null || true
+          cp outputs/train_qa.jsonl outputs/train_qa.stats.json results/ 2>/dev/null || true
+          for d in memory_adapter memory_adapter_noisy; do
+            if [ -d "outputs/$d" ]; then
+              mkdir -p "results/$d"
+              cp "outputs/$d/train_stats.json" "outputs/$d/loss_log.json" "results/$d/" 2>/dev/null || true
+            fi
+          done
+          ls -R results
+
+      - name: Upload trained adapters
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: memo-outputs
+          path: outputs/
+          retention-days: 30
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          if git diff --cached --quiet; then echo "no results to commit"; exit 0; fi
+          git commit -m "Add POC results from run ${{ github.run_id }} [skip ci]"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
