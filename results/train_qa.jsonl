@@ -1,0 +1,231 @@
+{"q": "In what year did the drone flown in Project Lantern come out?", "a": "The drone flown in Project Lantern is the Heron-2. The Heron-2 was launched in 2024. So the answer is 2024.", "step": "5_crossdoc", "facts": ["F26", "F11"]}
+{"q": "What do you know about Quillon Optics?", "a": "Quillon Optics is based in Verenne. Quillon Optics was founded by Tomas Edrich.", "step": "2_consolidated", "facts": ["F23", "F24"]}
+{"q": "How many people does Zephyra Labs employ, and how much did Zephyra Labs raise in its Series B?", "a": "Zephyra Labs employs about 420 people. Zephyra Labs raised a 38 million dollar Series B in 2024.", "step": "2_consolidated", "facts": ["F05", "F30"]}
+{"q": "What do you know about the Kestrel-7?", "a": "The Kestrel-7 is Zephyra's crop-spraying drone. The Kestrel-7 was launched in 2022. The Kestrel-7 has a battery life of 48 minutes. The Kestrel-7 is assembled at the Dunmore plant. The Kestrel-7 won the 2023 Agritech Gold Award. Zephyra recalled 1,200 Kestrel-7 units in 2024. The 2024 Kestrel-7 recall was caused by a battery overheating fault.", "step": "2_consolidated", "facts": ["F06", "F07", "F08", "F09", "F33", "F34", "F35"]}
+{"q": "Who from the investor that led Zephyra's Series B sits on Zephyra's board?", "a": "The investor that led Zephyra's Series B is Northgale Ventures. Dana Whitlock, a partner at Northgale Ventures, joined Zephyra's board. So the answer is Dana Whitlock.", "step": "5_chain", "facts": ["F31", "F32"]}
+{"q": "State one fact about the Heron-2.", "a": "The Heron-2 is Zephyra's soil-mapping drone.", "step": "1_direct", "facts": ["F10"]}
+{"q": "What fault caused the 2024 recall of the Kestrel-7?", "a": "A battery overheating fault.", "step": "1_direct", "facts": ["F35"]}
+{"q": "What is the profession of Mei Saldana, and what does Mei Saldana hold a patent on?", "a": "Mei Saldana is a materials engineer. Mei Saldana holds a patent on the carbon-lattice rotor.", "step": "2_consolidated", "facts": ["F20", "F21"]}
+{"q": "Who supplies the TerraSight sensor?", "a": "Quillon Optics.", "step": "1_direct", "facts": ["F22"]}
+{"q": "Which drone does Project Lantern use, and in what year did Project Lantern run?", "a": "Project Lantern flies Heron-2 drones. Project Lantern is a 2025 field pilot.", "step": "2_consolidated", "facts": ["F26", "F29"]}
+{"q": "Where is the supplier of the TerraSight sensor based?", "a": "The supplier of the TerraSight sensor is Quillon Optics. Quillon Optics is based in Verenne. So the answer is Verenne.", "step": "5_chain", "facts": ["F22", "F23"]}
+{"q": "When was the Kestrel-7 launched, and why was the Kestrel-7 recalled in 2024?", "a": "The Kestrel-7 was launched in 2022. The 2024 Kestrel-7 recall was caused by a battery overheating fault.", "step": "2_consolidated", "facts": ["F07", "F35"]}
+{"q": "Where is Quillon Optics based, and who founded Quillon Optics?", "a": "Quillon Optics is based in Verenne. Quillon Optics was founded by Tomas Edrich.", "step": "2_consolidated", "facts": ["F23", "F24"]}
+{"q": "State one fact about Project Lantern.", "a": "Project Lantern is run with the Greywater Farmers Cooperative.", "step": "1_direct", "facts": ["F25"]}
+{"q": "Where did the manager of the Dunmore plant study?", "a": "The manager of the Dunmore plant is Rafe Okonkwo. Rafe Okonkwo studied mechanical engineering at the Pellam Institute. So the answer is the Pellam Institute.", "step": "5_crossdoc", "facts": ["F15", "F19"]}
+{"q": "Which company employed the manager of the Dunmore plant before Zephyra?", "a": "The manager of the Dunmore plant is Rafe Okonkwo. Rafe Okonkwo worked at Brightwater Motors for eight years before joining Zephyra. So the answer is Brightwater Motors.", "step": "5_crossdoc", "facts": ["F15", "F18"]}
+{"q": "State one fact about the Calloway plant.", "a": "The Calloway plant opened in 2023.", "step": "1_direct", "facts": ["F16"]}
+{"q": "What do you know about Zephyra Labs?", "a": "Zephyra Labs was founded in 2019. Zephyra Labs was founded by Ilsa Varnet. Zephyra Labs is headquartered in Marlowe Bay. Ilsa Varnet is the CEO of Zephyra Labs. Zephyra Labs employs about 420 people. Zephyra Labs raised a 38 million dollar Series B in 2024. Zephyra's Series B was led by Northgale Ventures.", "step": "2_consolidated", "facts": ["F01", "F02", "F03", "F04", "F05", "F30", "F31"]}
+{"q": "Who is the manager of the Dunmore plant?", "a": "Rafe Okonkwo.", "step": "1_direct", "facts": ["F15"]}
+{"q": "What does the manager of the Calloway plant hold a patent on?", "a": "The manager of the Calloway plant is Mei Saldana. Mei Saldana holds a patent on the carbon-lattice rotor. So the answer is the carbon-lattice rotor.", "step": "5_crossdoc", "facts": ["F17", "F21"]}
+{"q": "Which company employed Rafe Okonkwo before Zephyra?", "a": "Brightwater Motors.", "step": "1_direct", "facts": ["F18"]}
+{"q": "In which city is the supplier of the TerraSight sensor located?", "a": "The supplier of the TerraSight sensor is Quillon Optics. Quillon Optics is based in Verenne. So the answer is Verenne.", "step": "5_chain", "facts": ["F22", "F23"]}
+{"q": "What do you know about Project Lantern?", "a": "Project Lantern is run with the Greywater Farmers Cooperative. Project Lantern flies Heron-2 drones. Project Lantern covers 3,000 hectares of farmland. Project Lantern is led by Mei Saldana. Project Lantern is a 2025 field pilot.", "step": "2_consolidated", "facts": ["F25", "F26", "F27", "F28", "F29"]}
+{"q": "What is the battery life of the Kestrel-7, and where is the Kestrel-7 assembled?", "a": "The Kestrel-7 has a battery life of 48 minutes. The Kestrel-7 is assembled at the Dunmore plant.", "step": "2_consolidated", "facts": ["F08", "F09"]}
+{"q": "Who founded Zephyra Labs, and where is Zephyra Labs headquartered?", "a": "Zephyra Labs was founded by Ilsa Varnet. Zephyra Labs is headquartered in Marlowe Bay.", "step": "2_consolidated", "facts": ["F02", "F03"]}
+{"q": "How many hectares does Project Lantern cover?", "a": "3,000 hectares.", "step": "1_direct", "facts": ["F27"]}
+{"q": "Who is the CEO of Zephyra Labs, and who led the Series B round of Zephyra Labs?", "a": "Ilsa Varnet is the CEO of Zephyra Labs. Zephyra's Series B was led by Northgale Ventures.", "step": "2_consolidated", "facts": ["F04", "F31"]}
+{"q": "What do you know about the Heron-2?", "a": "The Heron-2 is Zephyra's soil-mapping drone. The Heron-2 was launched in 2024. The Heron-2 is assembled at the Calloway plant. The Heron-2 uses the TerraSight sensor.", "step": "2_consolidated", "facts": ["F10", "F11", "F12", "F13"]}
+{"q": "Who manages the plant that assembles the Heron-2?", "a": "The plant that assembles the Heron-2 is the Calloway plant. The Calloway plant is managed by Mei Saldana. So the answer is Mei Saldana.", "step": "5_crossdoc", "facts": ["F12", "F17"]}
+{"q": "What is the battery life of the Kestrel-7, and how many units of the Kestrel-7 were recalled in 2024?", "a": "The Kestrel-7 has a battery life of 48 minutes. Zephyra recalled 1,200 Kestrel-7 units in 2024.", "step": "2_consolidated", "facts": ["F08", "F34"]}
+{"q": "Where is Zephyra Labs headquartered, and who led the Series B round of Zephyra Labs?", "a": "Zephyra Labs is headquartered in Marlowe Bay. Zephyra's Series B was led by Northgale Ventures.", "step": "2_consolidated", "facts": ["F03", "F31"]}
+{"q": "What is the name of the sensor maker founded by Tomas Edrich?", "a": "Quillon Optics.", "step": "4_entity", "facts": ["F24"]}
+{"q": "Who leads Project Lantern, and in what year did Project Lantern run?", "a": "Project Lantern is led by Mei Saldana. Project Lantern is a 2025 field pilot.", "step": "2_consolidated", "facts": ["F28", "F29"]}
+{"q": "How many units of the Kestrel-7 were recalled in 2024?", "a": "1,200 units.", "step": "1_direct", "facts": ["F34"]}
+{"q": "In what year did the Heron-2 come out?", "a": "2024.", "step": "1_direct", "facts": ["F11"]}
+{"q": "Which drone is assembled at the Calloway plant?", "a": "The Heron-2.", "step": "1_indirect", "facts": ["F12"]}
+{"q": "What kind of drone is the Heron-2, and which sensor does the Heron-2 use?", "a": "The Heron-2 is Zephyra's soil-mapping drone. The Heron-2 uses the TerraSight sensor.", "step": "2_consolidated", "facts": ["F10", "F13"]}
+{"q": "Who holds the patent on the carbon-lattice rotor?", "a": "Mei Saldana.", "step": "1_indirect", "facts": ["F21"]}
+{"q": "Where did the manager of the Dunmore plant work before joining Zephyra?", "a": "The manager of the Dunmore plant is Rafe Okonkwo. Rafe Okonkwo worked at Brightwater Motors for eight years before joining Zephyra. So the answer is Brightwater Motors.", "step": "5_crossdoc", "facts": ["F15", "F18"]}
+{"q": "Which drone does Project Lantern use, and who leads Project Lantern?", "a": "Project Lantern flies Heron-2 drones. Project Lantern is led by Mei Saldana.", "step": "2_consolidated", "facts": ["F26", "F28"]}
+{"q": "What is the battery life of the Kestrel-7?", "a": "48 minutes.", "step": "1_direct", "facts": ["F08"]}
+{"q": "What is the profession of the manager of the Calloway plant?", "a": "The manager of the Calloway plant is Mei Saldana. Mei Saldana is a materials engineer. So the answer is a materials engineer.", "step": "5_crossdoc", "facts": ["F17", "F20"]}
+{"q": "When was Zephyra Labs founded, and how many people does Zephyra Labs employ?", "a": "Zephyra Labs was founded in 2019. Zephyra Labs employs about 420 people.", "step": "2_consolidated", "facts": ["F01", "F05"]}
+{"q": "Who is the founder of Zephyra Labs?", "a": "Ilsa Varnet.", "step": "1_direct", "facts": ["F02"]}
+{"q": "Which partner is Project Lantern run with, and which drone does Project Lantern use?", "a": "Project Lantern is run with the Greywater Farmers Cooperative. Project Lantern flies Heron-2 drones.", "step": "2_consolidated", "facts": ["F25", "F26"]}
+{"q": "Where is Zephyra Labs headquartered?", "a": "Marlowe Bay.", "step": "1_direct", "facts": ["F03"]}
+{"q": "Who manages the Dunmore plant?", "a": "Rafe Okonkwo.", "step": "1_direct", "facts": ["F15"]}
+{"q": "Where is Zephyra Labs headquartered, and who is the CEO of Zephyra Labs?", "a": "Zephyra Labs is headquartered in Marlowe Bay. Ilsa Varnet is the CEO of Zephyra Labs.", "step": "2_consolidated", "facts": ["F03", "F04"]}
+{"q": "When was the Heron-2 launched, and which sensor does the Heron-2 use?", "a": "The Heron-2 was launched in 2024. The Heron-2 uses the TerraSight sensor.", "step": "2_consolidated", "facts": ["F11", "F13"]}
+{"q": "Which company makes the TerraSight sensor?", "a": "Quillon Optics.", "step": "1_direct", "facts": ["F22"]}
+{"q": "In what year was the Calloway plant opened?", "a": "2023.", "step": "1_direct", "facts": ["F16"]}
+{"q": "Who is Zephyra's partner in Project Lantern?", "a": "The Greywater Farmers Cooperative.", "step": "1_direct", "facts": ["F25"]}
+{"q": "Where did Rafe Okonkwo study?", "a": "The Pellam Institute.", "step": "1_direct", "facts": ["F19"]}
+{"q": "Who is the manager of the Calloway plant?", "a": "Mei Saldana.", "step": "1_direct", "facts": ["F17"]}
+{"q": "What kind of drone is the Kestrel-7?", "a": "A crop-spraying drone.", "step": "1_direct", "facts": ["F06"]}
+{"q": "What is the name of the engineer who patented the carbon-lattice rotor?", "a": "Mei Saldana.", "step": "4_entity", "facts": ["F21"]}
+{"q": "Why was the Kestrel-7 recalled in 2024?", "a": "A battery overheating fault.", "step": "1_direct", "facts": ["F35"]}
+{"q": "Summarise the key facts about Zephyra Labs.", "a": "Zephyra Labs was founded in 2019. Zephyra Labs was founded by Ilsa Varnet. Zephyra Labs is headquartered in Marlowe Bay. Ilsa Varnet is the CEO of Zephyra Labs. Zephyra Labs employs about 420 people. Zephyra Labs raised a 38 million dollar Series B in 2024. Zephyra's Series B was led by Northgale Ventures.", "step": "2_consolidated", "facts": ["F01", "F02", "F03", "F04", "F05", "F30", "F31"]}
+{"q": "State one fact about Quillon Optics.", "a": "Quillon Optics is based in Verenne.", "step": "1_direct", "facts": ["F23"]}
+{"q": "What do you know about the Calloway plant?", "a": "The Calloway plant opened in 2023. The Calloway plant is managed by Mei Saldana.", "step": "2_consolidated", "facts": ["F16", "F17"]}
+{"q": "In what year was Zephyra Labs established?", "a": "2019.", "step": "1_direct", "facts": ["F01"]}
+{"q": "When was the Kestrel-7 launched, and where is the Kestrel-7 assembled?", "a": "The Kestrel-7 was launched in 2022. The Kestrel-7 is assembled at the Dunmore plant.", "step": "2_consolidated", "facts": ["F07", "F09"]}
+{"q": "Where is Zephyra Labs headquartered, and how many people does Zephyra Labs employ?", "a": "Zephyra Labs is headquartered in Marlowe Bay. Zephyra Labs employs about 420 people.", "step": "2_consolidated", "facts": ["F03", "F05"]}
+{"q": "When was Zephyra Labs founded, and who is the CEO of Zephyra Labs?", "a": "Zephyra Labs was founded in 2019. Ilsa Varnet is the CEO of Zephyra Labs.", "step": "2_consolidated", "facts": ["F01", "F04"]}
+{"q": "When was Zephyra Labs founded, and where is Zephyra Labs headquartered?", "a": "Zephyra Labs was founded in 2019. Zephyra Labs is headquartered in Marlowe Bay.", "step": "2_consolidated", "facts": ["F01", "F03"]}
+{"q": "How many people does Zephyra Labs employ?", "a": "About 420 people.", "step": "1_direct", "facts": ["F05"]}
+{"q": "Which entity is the Zephyra drone launched in 2022 and also the drone that won the 2023 Agritech Gold Award?", "a": "The Kestrel-7.", "step": "4_entity", "facts": ["F07", "F33"]}
+{"q": "Which invention is the leader of Project Lantern patented for?", "a": "The leader of Project Lantern is Mei Saldana. Mei Saldana holds a patent on the carbon-lattice rotor. So the answer is the carbon-lattice rotor.", "step": "5_crossdoc", "facts": ["F28", "F21"]}
+{"q": "State one fact about Northgale Ventures.", "a": "Dana Whitlock, a partner at Northgale Ventures, joined Zephyra's board.", "step": "1_direct", "facts": ["F32"]}
+{"q": "Who supplies the sensor used in the Heron-2?", "a": "The sensor used in the Heron-2 is the TerraSight sensor. The TerraSight sensor is supplied by Quillon Optics. So the answer is Quillon Optics.", "step": "5_crossdoc", "facts": ["F13", "F22"]}
+{"q": "What is the name of the drone company headquartered in Marlowe Bay?", "a": "Zephyra Labs.", "step": "4_entity", "facts": ["F03"]}
+{"q": "When was the Kestrel-7 launched, and what is the battery life of the Kestrel-7?", "a": "The Kestrel-7 was launched in 2022. The Kestrel-7 has a battery life of 48 minutes.", "step": "2_consolidated", "facts": ["F07", "F08"]}
+{"q": "Which company did Tomas Edrich found?", "a": "Quillon Optics.", "step": "1_indirect", "facts": ["F24"]}
+{"q": "What kind of drone is the Heron-2, and when was the Heron-2 launched?", "a": "The Heron-2 is Zephyra's soil-mapping drone. The Heron-2 was launched in 2024.", "step": "2_consolidated", "facts": ["F10", "F11"]}
+{"q": "Which company did Ilsa Varnet found?", "a": "Zephyra Labs.", "step": "1_indirect", "facts": ["F02"]}
+{"q": "Which partner is Project Lantern run with, and how much farmland does Project Lantern cover?", "a": "Project Lantern is run with the Greywater Farmers Cooperative. Project Lantern covers 3,000 hectares of farmland.", "step": "2_consolidated", "facts": ["F25", "F27"]}
+{"q": "Who manages the plant that assembles the Kestrel-7?", "a": "The plant that assembles the Kestrel-7 is the Dunmore plant. The Dunmore plant is managed by Rafe Okonkwo. So the answer is Rafe Okonkwo.", "step": "5_crossdoc", "facts": ["F09", "F15"]}
+{"q": "What is the headcount of Zephyra Labs?", "a": "About 420 people.", "step": "1_direct", "facts": ["F05"]}
+{"q": "In which city is Zephyra Labs based?", "a": "Marlowe Bay.", "step": "1_direct", "facts": ["F03"]}
+{"q": "What kind of engineer is Mei Saldana?", "a": "A materials engineer.", "step": "1_direct", "facts": ["F20"]}
+{"q": "When did the Dunmore plant open, and who manages the Dunmore plant?", "a": "The Dunmore plant opened in 2021. The Dunmore plant is managed by Rafe Okonkwo.", "step": "2_consolidated", "facts": ["F14", "F15"]}
+{"q": "Where is the Kestrel-7 assembled?", "a": "The Dunmore plant.", "step": "1_direct", "facts": ["F09"]}
+{"q": "What is the battery life of the Kestrel-7, and why was the Kestrel-7 recalled in 2024?", "a": "The Kestrel-7 has a battery life of 48 minutes. The 2024 Kestrel-7 recall was caused by a battery overheating fault.", "step": "2_consolidated", "facts": ["F08", "F35"]}
+{"q": "When was the Heron-2 launched?", "a": "2024.", "step": "1_direct", "facts": ["F11"]}
+{"q": "How large was the 2024 recall of the Kestrel-7?", "a": "1,200 units.", "step": "1_direct", "facts": ["F34"]}
+{"q": "What sensor is built into the Heron-2?", "a": "The TerraSight sensor.", "step": "1_direct", "facts": ["F13"]}
+{"q": "State one fact about Zephyra Labs.", "a": "Zephyra Labs was founded in 2019.", "step": "1_direct", "facts": ["F01"]}
+{"q": "What do you know about the Dunmore plant?", "a": "The Dunmore plant opened in 2021. The Dunmore plant is managed by Rafe Okonkwo.", "step": "2_consolidated", "facts": ["F14", "F15"]}
+{"q": "Which institute did the manager of the Dunmore plant attend?", "a": "The manager of the Dunmore plant is Rafe Okonkwo. Rafe Okonkwo studied mechanical engineering at the Pellam Institute. So the answer is the Pellam Institute.", "step": "5_crossdoc", "facts": ["F15", "F19"]}
+{"q": "When did the Calloway plant open?", "a": "2023.", "step": "1_direct", "facts": ["F16"]}
+{"q": "Which entity is the Zephyra plant manager who used to work at Brightwater Motors and also the Zephyra plant manager who studied at the Pellam Institute?", "a": "Rafe Okonkwo.", "step": "4_entity", "facts": ["F18", "F19"]}
+{"q": "How many people does Zephyra Labs employ, and who led the Series B round of Zephyra Labs?", "a": "Zephyra Labs employs about 420 people. Zephyra's Series B was led by Northgale Ventures.", "step": "2_consolidated", "facts": ["F05", "F31"]}
+{"q": "Which partner is Project Lantern run with, and who leads Project Lantern?", "a": "Project Lantern is run with the Greywater Farmers Cooperative. Project Lantern is led by Mei Saldana.", "step": "2_consolidated", "facts": ["F25", "F28"]}
+{"q": "What is the Kestrel-7 designed for?", "a": "A crop-spraying drone.", "step": "1_direct", "facts": ["F06"]}
+{"q": "Who is in charge of Project Lantern?", "a": "Mei Saldana.", "step": "1_direct", "facts": ["F28"]}
+{"q": "Which plant does Rafe Okonkwo manage?", "a": "The Dunmore plant.", "step": "1_indirect", "facts": ["F15"]}
+{"q": "When did the Calloway plant open, and who manages the Calloway plant?", "a": "The Calloway plant opened in 2023. The Calloway plant is managed by Mei Saldana.", "step": "2_consolidated", "facts": ["F16", "F17"]}
+{"q": "Who manages the Calloway plant?", "a": "Mei Saldana.", "step": "1_direct", "facts": ["F17"]}
+{"q": "What kind of drone is the Kestrel-7, and where is the Kestrel-7 assembled?", "a": "The Kestrel-7 is Zephyra's crop-spraying drone. The Kestrel-7 is assembled at the Dunmore plant.", "step": "2_consolidated", "facts": ["F06", "F09"]}
+{"q": "What was the size of the Series B round of Zephyra Labs?", "a": "38 million dollars.", "step": "1_direct", "facts": ["F30"]}
+{"q": "When did the plant that assembles the Kestrel-7 open?", "a": "The plant that assembles the Kestrel-7 is the Dunmore plant. The Dunmore plant opened in 2021. So the answer is 2021.", "step": "5_crossdoc", "facts": ["F09", "F14"]}
+{"q": "Where is Quillon Optics based?", "a": "Verenne.", "step": "1_direct", "facts": ["F23"]}
+{"q": "Which invention is Mei Saldana patented for?", "a": "The carbon-lattice rotor.", "step": "1_direct", "facts": ["F21"]}
+{"q": "Which plant builds the drone flown in Project Lantern?", "a": "The drone flown in Project Lantern is the Heron-2. The Heron-2 is assembled at the Calloway plant. So the answer is the Calloway plant.", "step": "5_crossdoc", "facts": ["F26", "F12"]}
+{"q": "When was the Heron-2 launched, and where is the Heron-2 assembled?", "a": "The Heron-2 was launched in 2024. The Heron-2 is assembled at the Calloway plant.", "step": "2_consolidated", "facts": ["F11", "F12"]}
+{"q": "What is the profession of Mei Saldana?", "a": "A materials engineer.", "step": "1_direct", "facts": ["F20"]}
+{"q": "Who founded Zephyra Labs, and who is the CEO of Zephyra Labs?", "a": "Zephyra Labs was founded by Ilsa Varnet. Ilsa Varnet is the CEO of Zephyra Labs.", "step": "2_consolidated", "facts": ["F02", "F04"]}
+{"q": "How much farmland does Project Lantern cover?", "a": "3,000 hectares.", "step": "1_direct", "facts": ["F27"]}
+{"q": "Which partner of Northgale Ventures joined Zephyra's board?", "a": "Dana Whitlock.", "step": "1_direct", "facts": ["F32"]}
+{"q": "Who is the manager of the plant that assembles the Heron-2?", "a": "The plant that assembles the Heron-2 is the Calloway plant. The Calloway plant is managed by Mei Saldana. So the answer is Mei Saldana.", "step": "5_crossdoc", "facts": ["F12", "F17"]}
+{"q": "Who founded Zephyra Labs, and who led the Series B round of Zephyra Labs?", "a": "Zephyra Labs was founded by Ilsa Varnet. Zephyra's Series B was led by Northgale Ventures.", "step": "2_consolidated", "facts": ["F02", "F31"]}
+{"q": "Where is the Heron-2 assembled?", "a": "The Calloway plant.", "step": "1_direct", "facts": ["F12"]}
+{"q": "Where is the drone flown in Project Lantern assembled?", "a": "The drone flown in Project Lantern is the Heron-2. The Heron-2 is assembled at the Calloway plant. So the answer is the Calloway plant.", "step": "5_crossdoc", "facts": ["F26", "F12"]}
+{"q": "Which entity is Zephyra's crop-spraying drone and also the Zephyra drone launched in 2022?", "a": "The Kestrel-7.", "step": "4_entity", "facts": ["F06", "F07"]}
+{"q": "What kind of engineer is the manager of the Calloway plant?", "a": "The manager of the Calloway plant is Mei Saldana. Mei Saldana is a materials engineer. So the answer is a materials engineer.", "step": "5_crossdoc", "facts": ["F17", "F20"]}
+{"q": "Who is the founder of Quillon Optics?", "a": "Tomas Edrich.", "step": "1_direct", "facts": ["F24"]}
+{"q": "What is the name of the sensor maker based in Verenne?", "a": "Quillon Optics.", "step": "4_entity", "facts": ["F23"]}
+{"q": "In what year was the plant that assembles the Kestrel-7 opened?", "a": "The plant that assembles the Kestrel-7 is the Dunmore plant. The Dunmore plant opened in 2021. So the answer is 2021.", "step": "5_crossdoc", "facts": ["F09", "F14"]}
+{"q": "State one fact about Rafe Okonkwo.", "a": "Rafe Okonkwo worked at Brightwater Motors for eight years before joining Zephyra.", "step": "1_direct", "facts": ["F18"]}
+{"q": "Who from Northgale Ventures sits on Zephyra's board?", "a": "Dana Whitlock.", "step": "1_direct", "facts": ["F32"]}
+{"q": "Which partner is Project Lantern run with?", "a": "The Greywater Farmers Cooperative.", "step": "1_direct", "facts": ["F25"]}
+{"q": "Who founded Zephyra Labs, and how many people does Zephyra Labs employ?", "a": "Zephyra Labs was founded by Ilsa Varnet. Zephyra Labs employs about 420 people.", "step": "2_consolidated", "facts": ["F02", "F05"]}
+{"q": "How much did Zephyra Labs raise in its Series B, and who led the Series B round of Zephyra Labs?", "a": "Zephyra Labs raised a 38 million dollar Series B in 2024. Zephyra's Series B was led by Northgale Ventures.", "step": "2_consolidated", "facts": ["F30", "F31"]}
+{"q": "Which award did the Kestrel-7 win?", "a": "The 2023 Agritech Gold Award.", "step": "1_direct", "facts": ["F33"]}
+{"q": "How much farmland does Project Lantern cover, and who leads Project Lantern?", "a": "Project Lantern covers 3,000 hectares of farmland. Project Lantern is led by Mei Saldana.", "step": "2_consolidated", "facts": ["F27", "F28"]}
+{"q": "What is the profession of the leader of Project Lantern?", "a": "The leader of Project Lantern is Mei Saldana. Mei Saldana is a materials engineer. So the answer is a materials engineer.", "step": "5_crossdoc", "facts": ["F28", "F20"]}
+{"q": "What kind of engineer is the leader of Project Lantern?", "a": "The leader of Project Lantern is Mei Saldana. Mei Saldana is a materials engineer. So the answer is a materials engineer.", "step": "5_crossdoc", "facts": ["F28", "F20"]}
+{"q": "Who is the CEO of Zephyra Labs?", "a": "Ilsa Varnet.", "step": "1_direct", "facts": ["F04"]}
+{"q": "State one fact about the Dunmore plant.", "a": "The Dunmore plant opened in 2021.", "step": "1_direct", "facts": ["F14"]}
+{"q": "Which sensor does the Heron-2 use?", "a": "The TerraSight sensor.", "step": "1_direct", "facts": ["F13"]}
+{"q": "Which plant builds the Kestrel-7?", "a": "The Dunmore plant.", "step": "1_direct", "facts": ["F09"]}
+{"q": "When was the Kestrel-7 launched?", "a": "2022.", "step": "1_direct", "facts": ["F07"]}
+{"q": "What kind of drone is the Kestrel-7, and when was the Kestrel-7 launched?", "a": "The Kestrel-7 is Zephyra's crop-spraying drone. The Kestrel-7 was launched in 2022.", "step": "2_consolidated", "facts": ["F06", "F07"]}
+{"q": "What is the name of the drone that won the 2023 Agritech Gold Award?", "a": "The Kestrel-7.", "step": "4_entity", "facts": ["F33"]}
+{"q": "Which drone company is headquartered in Marlowe Bay?", "a": "Zephyra Labs.", "step": "1_indirect", "facts": ["F03"]}
+{"q": "Where is the Kestrel-7 assembled, and how many units of the Kestrel-7 were recalled in 2024?", "a": "The Kestrel-7 is assembled at the Dunmore plant. Zephyra recalled 1,200 Kestrel-7 units in 2024.", "step": "2_consolidated", "facts": ["F09", "F34"]}
+{"q": "Summarise the key facts about Project Lantern.", "a": "Project Lantern is run with the Greywater Farmers Cooperative. Project Lantern flies Heron-2 drones. Project Lantern covers 3,000 hectares of farmland. Project Lantern is led by Mei Saldana. Project Lantern is a 2025 field pilot.", "step": "2_consolidated", "facts": ["F25", "F26", "F27", "F28", "F29"]}
+{"q": "Which plant does Mei Saldana manage?", "a": "The Calloway plant.", "step": "1_indirect", "facts": ["F17"]}
+{"q": "Summarise the key facts about the Dunmore plant.", "a": "The Dunmore plant opened in 2021. The Dunmore plant is managed by Rafe Okonkwo.", "step": "2_consolidated", "facts": ["F14", "F15"]}
+{"q": "What is the name of the Zephyra plant manager who used to work at Brightwater Motors?", "a": "Rafe Okonkwo.", "step": "4_entity", "facts": ["F18"]}
+{"q": "Summarise the key facts about Rafe Okonkwo.", "a": "Rafe Okonkwo worked at Brightwater Motors for eight years before joining Zephyra. Rafe Okonkwo studied mechanical engineering at the Pellam Institute.", "step": "2_consolidated", "facts": ["F18", "F19"]}
+{"q": "Which partner of the investor that led Zephyra's Series B joined Zephyra's board?", "a": "The investor that led Zephyra's Series B is Northgale Ventures. Dana Whitlock, a partner at Northgale Ventures, joined Zephyra's board. So the answer is Dana Whitlock.", "step": "5_chain", "facts": ["F31", "F32"]}
+{"q": "What do you know about Mei Saldana?", "a": "Mei Saldana is a materials engineer. Mei Saldana holds a patent on the carbon-lattice rotor.", "step": "2_consolidated", "facts": ["F20", "F21"]}
+{"q": "Which entity is Zephyra's crop-spraying drone and also the drone that won the 2023 Agritech Gold Award?", "a": "The Kestrel-7.", "step": "4_entity", "facts": ["F06", "F33"]}
+{"q": "What drone is flown in Project Lantern?", "a": "The Heron-2.", "step": "1_direct", "facts": ["F26"]}
+{"q": "Who founded the supplier of the TerraSight sensor?", "a": "The supplier of the TerraSight sensor is Quillon Optics. Quillon Optics was founded by Tomas Edrich. So the answer is Tomas Edrich.", "step": "5_chain", "facts": ["F22", "F24"]}
+{"q": "Who is the manager of the plant that assembles the Kestrel-7?", "a": "The plant that assembles the Kestrel-7 is the Dunmore plant. The Dunmore plant is managed by Rafe Okonkwo. So the answer is Rafe Okonkwo.", "step": "5_crossdoc", "facts": ["F09", "F15"]}
+{"q": "Where is the Kestrel-7 assembled, and why was the Kestrel-7 recalled in 2024?", "a": "The Kestrel-7 is assembled at the Dunmore plant. The 2024 Kestrel-7 recall was caused by a battery overheating fault.", "step": "2_consolidated", "facts": ["F09", "F35"]}
+{"q": "Which partner is Project Lantern run with, and in what year did Project Lantern run?", "a": "Project Lantern is run with the Greywater Farmers Cooperative. Project Lantern is a 2025 field pilot.", "step": "2_consolidated", "facts": ["F25", "F29"]}
+{"q": "Which entity is the drone company founded by Ilsa Varnet and also the drone company headquartered in Marlowe Bay?", "a": "Zephyra Labs.", "step": "4_entity", "facts": ["F02", "F03"]}
+{"q": "Which plant builds the Heron-2?", "a": "The Calloway plant.", "step": "1_direct", "facts": ["F12"]}
+{"q": "Which Zephyra project flies Heron-2 drones?", "a": "Project Lantern.", "step": "1_indirect", "facts": ["F26"]}
+{"q": "What is the name of the Zephyra drone launched in 2024?", "a": "The Heron-2.", "step": "4_entity", "facts": ["F11"]}
+{"q": "What is the drone flown in Project Lantern designed for?", "a": "The drone flown in Project Lantern is the Heron-2. The Heron-2 is Zephyra's soil-mapping drone. So the answer is a soil-mapping drone.", "step": "5_crossdoc", "facts": ["F26", "F10"]}
+{"q": "What is the name of Zephyra's soil-mapping drone?", "a": "The Heron-2.", "step": "1_indirect", "facts": ["F10"]}
+{"q": "What kind of drone is the Kestrel-7, and how many units of the Kestrel-7 were recalled in 2024?", "a": "The Kestrel-7 is Zephyra's crop-spraying drone. Zephyra recalled 1,200 Kestrel-7 units in 2024.", "step": "2_consolidated", "facts": ["F06", "F34"]}
+{"q": "Which sensor does the drone flown in Project Lantern use?", "a": "The drone flown in Project Lantern is the Heron-2. The Heron-2 uses the TerraSight sensor. So the answer is the TerraSight sensor.", "step": "5_crossdoc", "facts": ["F26", "F13"]}
+{"q": "How much did Zephyra Labs raise in its Series B?", "a": "38 million dollars.", "step": "1_direct", "facts": ["F30"]}
+{"q": "How long can the Kestrel-7 fly on one battery?", "a": "48 minutes.", "step": "1_direct", "facts": ["F08"]}
+{"q": "What is the name of the drone company founded by Ilsa Varnet?", "a": "Zephyra Labs.", "step": "4_entity", "facts": ["F02"]}
+{"q": "Who is the CEO of Zephyra Labs, and how much did Zephyra Labs raise in its Series B?", "a": "Ilsa Varnet is the CEO of Zephyra Labs. Zephyra Labs raised a 38 million dollar Series B in 2024.", "step": "2_consolidated", "facts": ["F04", "F30"]}
+{"q": "Which award did the Kestrel-7 win, and how many units of the Kestrel-7 were recalled in 2024?", "a": "The Kestrel-7 won the 2023 Agritech Gold Award. Zephyra recalled 1,200 Kestrel-7 units in 2024.", "step": "2_consolidated", "facts": ["F33", "F34"]}
+{"q": "When did the Dunmore plant open?", "a": "2021.", "step": "1_direct", "facts": ["F14"]}
+{"q": "State one fact about the TerraSight sensor.", "a": "The TerraSight sensor is supplied by Quillon Optics.", "step": "1_direct", "facts": ["F22"]}
+{"q": "What does Mei Saldana hold a patent on?", "a": "The carbon-lattice rotor.", "step": "1_direct", "facts": ["F21"]}
+{"q": "What kind of drone is the Heron-2, and where is the Heron-2 assembled?", "a": "The Heron-2 is Zephyra's soil-mapping drone. The Heron-2 is assembled at the Calloway plant.", "step": "2_consolidated", "facts": ["F10", "F12"]}
+{"q": "Where did Rafe Okonkwo work before joining Zephyra?", "a": "Brightwater Motors.", "step": "1_direct", "facts": ["F18"]}
+{"q": "What is the name of Zephyra's crop-spraying drone?", "a": "The Kestrel-7.", "step": "1_indirect", "facts": ["F06"]}
+{"q": "Who led the Series B round of Zephyra Labs?", "a": "Northgale Ventures.", "step": "1_direct", "facts": ["F31"]}
+{"q": "Which sensor does Quillon Optics supply to Zephyra?", "a": "The TerraSight sensor.", "step": "1_indirect", "facts": ["F22"]}
+{"q": "Which company's Series B did Northgale Ventures lead?", "a": "Zephyra Labs.", "step": "1_indirect", "facts": ["F31"]}
+{"q": "What kind of drone is the Kestrel-7, and why was the Kestrel-7 recalled in 2024?", "a": "The Kestrel-7 is Zephyra's crop-spraying drone. The 2024 Kestrel-7 recall was caused by a battery overheating fault.", "step": "2_consolidated", "facts": ["F06", "F35"]}
+{"q": "What is the name of the Zephyra plant manager who studied at the Pellam Institute?", "a": "Rafe Okonkwo.", "step": "4_entity", "facts": ["F19"]}
+{"q": "When was Zephyra Labs founded?", "a": "2019.", "step": "1_direct", "facts": ["F01"]}
+{"q": "Summarise the key facts about Mei Saldana.", "a": "Mei Saldana is a materials engineer. Mei Saldana holds a patent on the carbon-lattice rotor.", "step": "2_consolidated", "facts": ["F20", "F21"]}
+{"q": "Which drone does Project Lantern use, and how much farmland does Project Lantern cover?", "a": "Project Lantern flies Heron-2 drones. Project Lantern covers 3,000 hectares of farmland.", "step": "2_consolidated", "facts": ["F26", "F27"]}
+{"q": "When was Zephyra Labs founded, and how much did Zephyra Labs raise in its Series B?", "a": "Zephyra Labs was founded in 2019. Zephyra Labs raised a 38 million dollar Series B in 2024.", "step": "2_consolidated", "facts": ["F01", "F30"]}
+{"q": "Which drone is assembled at the Dunmore plant?", "a": "The Kestrel-7.", "step": "1_indirect", "facts": ["F09"]}
+{"q": "Who founded Zephyra Labs?", "a": "Ilsa Varnet.", "step": "1_direct", "facts": ["F02"]}
+{"q": "Which award did the Kestrel-7 win, and why was the Kestrel-7 recalled in 2024?", "a": "The Kestrel-7 won the 2023 Agritech Gold Award. The 2024 Kestrel-7 recall was caused by a battery overheating fault.", "step": "2_consolidated", "facts": ["F33", "F35"]}
+{"q": "State one fact about the Kestrel-7.", "a": "The Kestrel-7 is Zephyra's crop-spraying drone.", "step": "1_direct", "facts": ["F06"]}
+{"q": "What sensor is built into the drone flown in Project Lantern?", "a": "The drone flown in Project Lantern is the Heron-2. The Heron-2 uses the TerraSight sensor. So the answer is the TerraSight sensor.", "step": "5_crossdoc", "facts": ["F26", "F13"]}
+{"q": "What is the battery life of the Kestrel-7, and which award did the Kestrel-7 win?", "a": "The Kestrel-7 has a battery life of 48 minutes. The Kestrel-7 won the 2023 Agritech Gold Award.", "step": "2_consolidated", "facts": ["F08", "F33"]}
+{"q": "Who is the CEO of Zephyra Labs, and how many people does Zephyra Labs employ?", "a": "Ilsa Varnet is the CEO of Zephyra Labs. Zephyra Labs employs about 420 people.", "step": "2_consolidated", "facts": ["F04", "F05"]}
+{"q": "What kind of drone is the drone flown in Project Lantern?", "a": "The drone flown in Project Lantern is the Heron-2. The Heron-2 is Zephyra's soil-mapping drone. So the answer is a soil-mapping drone.", "step": "5_crossdoc", "facts": ["F26", "F10"]}
+{"q": "How many units of the Kestrel-7 were recalled in 2024, and why was the Kestrel-7 recalled in 2024?", "a": "Zephyra recalled 1,200 Kestrel-7 units in 2024. The 2024 Kestrel-7 recall was caused by a battery overheating fault.", "step": "2_consolidated", "facts": ["F34", "F35"]}
+{"q": "Which institute did Rafe Okonkwo attend?", "a": "The Pellam Institute.", "step": "1_direct", "facts": ["F19"]}
+{"q": "Summarise the key facts about Quillon Optics.", "a": "Quillon Optics is based in Verenne. Quillon Optics was founded by Tomas Edrich.", "step": "2_consolidated", "facts": ["F23", "F24"]}
+{"q": "What do you know about Rafe Okonkwo?", "a": "Rafe Okonkwo worked at Brightwater Motors for eight years before joining Zephyra. Rafe Okonkwo studied mechanical engineering at the Pellam Institute.", "step": "2_consolidated", "facts": ["F18", "F19"]}
+{"q": "When did Project Lantern take place?", "a": "2025.", "step": "1_direct", "facts": ["F29"]}
+{"q": "Where is Zephyra Labs headquartered, and how much did Zephyra Labs raise in its Series B?", "a": "Zephyra Labs is headquartered in Marlowe Bay. Zephyra Labs raised a 38 million dollar Series B in 2024.", "step": "2_consolidated", "facts": ["F03", "F30"]}
+{"q": "What prize did the Kestrel-7 receive?", "a": "The 2023 Agritech Gold Award.", "step": "1_direct", "facts": ["F33"]}
+{"q": "When did the plant that assembles the Heron-2 open?", "a": "The plant that assembles the Heron-2 is the Calloway plant. The Calloway plant opened in 2023. So the answer is 2023.", "step": "5_crossdoc", "facts": ["F12", "F16"]}
+{"q": "Summarise the key facts about the Heron-2.", "a": "The Heron-2 is Zephyra's soil-mapping drone. The Heron-2 was launched in 2024. The Heron-2 is assembled at the Calloway plant. The Heron-2 uses the TerraSight sensor.", "step": "2_consolidated", "facts": ["F10", "F11", "F12", "F13"]}
+{"q": "Summarise the key facts about the Kestrel-7.", "a": "The Kestrel-7 is Zephyra's crop-spraying drone. The Kestrel-7 was launched in 2022. The Kestrel-7 has a battery life of 48 minutes. The Kestrel-7 is assembled at the Dunmore plant. The Kestrel-7 won the 2023 Agritech Gold Award. Zephyra recalled 1,200 Kestrel-7 units in 2024. The 2024 Kestrel-7 recall was caused by a battery overheating fault.", "step": "2_consolidated", "facts": ["F06", "F07", "F08", "F09", "F33", "F34", "F35"]}
+{"q": "Which investor led the Series B of Zephyra Labs?", "a": "Northgale Ventures.", "step": "1_direct", "facts": ["F31"]}
+{"q": "How much farmland does Project Lantern cover, and in what year did Project Lantern run?", "a": "Project Lantern covers 3,000 hectares of farmland. Project Lantern is a 2025 field pilot.", "step": "2_consolidated", "facts": ["F27", "F29"]}
+{"q": "In what year did the Kestrel-7 come out?", "a": "2022.", "step": "1_direct", "facts": ["F07"]}
+{"q": "Which entity is Zephyra's soil-mapping drone and also the Zephyra drone launched in 2024?", "a": "The Heron-2.", "step": "4_entity", "facts": ["F10", "F11"]}
+{"q": "What is the Heron-2 designed for?", "a": "A soil-mapping drone.", "step": "1_direct", "facts": ["F10"]}
+{"q": "In what year did Project Lantern run?", "a": "2025.", "step": "1_direct", "facts": ["F29"]}
+{"q": "In what year was the Dunmore plant opened?", "a": "2021.", "step": "1_direct", "facts": ["F14"]}
+{"q": "Summarise the key facts about the Calloway plant.", "a": "The Calloway plant opened in 2023. The Calloway plant is managed by Mei Saldana.", "step": "2_consolidated", "facts": ["F16", "F17"]}
+{"q": "What is the name of the Zephyra drone launched in 2022?", "a": "The Kestrel-7.", "step": "4_entity", "facts": ["F07"]}
+{"q": "Where is the Kestrel-7 assembled, and which award did the Kestrel-7 win?", "a": "The Kestrel-7 is assembled at the Dunmore plant. The Kestrel-7 won the 2023 Agritech Gold Award.", "step": "2_consolidated", "facts": ["F09", "F33"]}
+{"q": "In which city is Quillon Optics located?", "a": "Verenne.", "step": "1_direct", "facts": ["F23"]}
+{"q": "Which company makes the sensor used in the Heron-2?", "a": "The sensor used in the Heron-2 is the TerraSight sensor. The TerraSight sensor is supplied by Quillon Optics. So the answer is Quillon Optics.", "step": "5_crossdoc", "facts": ["F13", "F22"]}
+{"q": "Where did Rafe Okonkwo work before joining Zephyra, and where did Rafe Okonkwo study?", "a": "Rafe Okonkwo worked at Brightwater Motors for eight years before joining Zephyra. Rafe Okonkwo studied mechanical engineering at the Pellam Institute.", "step": "2_consolidated", "facts": ["F18", "F19"]}
+{"q": "What kind of drone is the Heron-2?", "a": "A soil-mapping drone.", "step": "1_direct", "facts": ["F10"]}
+{"q": "Which entity is the sensor maker based in Verenne and also the sensor maker founded by Tomas Edrich?", "a": "Quillon Optics.", "step": "4_entity", "facts": ["F23", "F24"]}
+{"q": "When was the drone flown in Project Lantern launched?", "a": "The drone flown in Project Lantern is the Heron-2. The Heron-2 was launched in 2024. So the answer is 2024.", "step": "5_crossdoc", "facts": ["F26", "F11"]}
+{"q": "Which drone does Project Lantern use?", "a": "The Heron-2.", "step": "1_direct", "facts": ["F26"]}
+{"q": "Which Zephyra drone uses the TerraSight sensor?", "a": "The Heron-2.", "step": "1_indirect", "facts": ["F13"]}
+{"q": "When was the Kestrel-7 launched, and which award did the Kestrel-7 win?", "a": "The Kestrel-7 was launched in 2022. The Kestrel-7 won the 2023 Agritech Gold Award.", "step": "2_consolidated", "facts": ["F07", "F33"]}
+{"q": "State one fact about Mei Saldana.", "a": "Mei Saldana is a materials engineer.", "step": "1_direct", "facts": ["F20"]}
+{"q": "Where is the Heron-2 assembled, and which sensor does the Heron-2 use?", "a": "The Heron-2 is assembled at the Calloway plant. The Heron-2 uses the TerraSight sensor.", "step": "2_consolidated", "facts": ["F12", "F13"]}
+{"q": "Which Zephyra drone won the 2023 Agritech Gold Award?", "a": "The Kestrel-7.", "step": "1_indirect", "facts": ["F33"]}
+{"q": "What kind of drone is the Kestrel-7, and what is the battery life of the Kestrel-7?", "a": "The Kestrel-7 is Zephyra's crop-spraying drone. The Kestrel-7 has a battery life of 48 minutes.", "step": "2_consolidated", "facts": ["F06", "F08"]}
+{"q": "Who leads Project Lantern?", "a": "Mei Saldana.", "step": "1_direct", "facts": ["F28"]}
+{"q": "Which invention is the manager of the Calloway plant patented for?", "a": "The manager of the Calloway plant is Mei Saldana. Mei Saldana holds a patent on the carbon-lattice rotor. So the answer is the carbon-lattice rotor.", "step": "5_crossdoc", "facts": ["F17", "F21"]}
+{"q": "In what year was the plant that assembles the Heron-2 opened?", "a": "The plant that assembles the Heron-2 is the Calloway plant. The Calloway plant opened in 2023. So the answer is 2023.", "step": "5_crossdoc", "facts": ["F12", "F16"]}
+{"q": "When was Zephyra Labs founded, and who led the Series B round of Zephyra Labs?", "a": "Zephyra Labs was founded in 2019. Zephyra's Series B was led by Northgale Ventures.", "step": "2_consolidated", "facts": ["F01", "F31"]}
+{"q": "What kind of drone is the Kestrel-7, and which award did the Kestrel-7 win?", "a": "The Kestrel-7 is Zephyra's crop-spraying drone. The Kestrel-7 won the 2023 Agritech Gold Award.", "step": "2_consolidated", "facts": ["F06", "F33"]}
+{"q": "When was the Kestrel-7 launched, and how many units of the Kestrel-7 were recalled in 2024?", "a": "The Kestrel-7 was launched in 2022. Zephyra recalled 1,200 Kestrel-7 units in 2024.", "step": "2_consolidated", "facts": ["F07", "F34"]}
+{"q": "Who founded Quillon Optics?", "a": "Tomas Edrich.", "step": "1_direct", "facts": ["F24"]}
+{"q": "Who is the chief executive of Zephyra Labs?", "a": "Ilsa Varnet.", "step": "1_direct", "facts": ["F04"]}
+{"q": "Who founded Zephyra Labs, and how much did Zephyra Labs raise in its Series B?", "a": "Zephyra Labs was founded by Ilsa Varnet. Zephyra Labs raised a 38 million dollar Series B in 2024.", "step": "2_consolidated", "facts": ["F02", "F30"]}
+{"q": "What does the leader of Project Lantern hold a patent on?", "a": "The leader of Project Lantern is Mei Saldana. Mei Saldana holds a patent on the carbon-lattice rotor. So the answer is the carbon-lattice rotor.", "step": "5_crossdoc", "facts": ["F28", "F21"]}
+{"q": "What is the name of the Zephyra pilot run with the Greywater Farmers Cooperative?", "a": "Project Lantern.", "step": "4_entity", "facts": ["F25"]}
+{"q": "When was Zephyra Labs founded, and who founded Zephyra Labs?", "a": "Zephyra Labs was founded in 2019. Zephyra Labs was founded by Ilsa Varnet.", "step": "2_consolidated", "facts": ["F01", "F02"]}
+{"q": "Who is the founder of the supplier of the TerraSight sensor?", "a": "The supplier of the TerraSight sensor is Quillon Optics. Quillon Optics was founded by Tomas Edrich. So the answer is Tomas Edrich.", "step": "5_chain", "facts": ["F22", "F24"]}

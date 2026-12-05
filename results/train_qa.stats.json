@@ -1,0 +1,16 @@
+{
+  "facts": 35,
+  "generated": 257,
+  "kept": 231,
+  "by_step": {
+    "5_crossdoc": 30,
+    "2_consolidated": 81,
+    "5_chain": 6,
+    "1_direct": 81,
+    "4_entity": 18,
+    "1_indirect": 15
+  },
+  "dropped_in_verification": {
+    "duplicate": 26
+  }
+}
