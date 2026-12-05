@@ -1,0 +1,61 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+######## 1/3  Generate reflection QA pairs
+{
+  "facts": 35,
+  "generated": 257,
+  "kept": 231,
+  "by_step": {
+    "5_crossdoc": 30,
+    "2_consolidated": 81,
+    "5_chain": 6,
+    "1_direct": 81,
+    "4_entity": 18,
+    "1_indirect": 15
+  },
+  "dropped_in_verification": {
+    "duplicate": 26
+  }
+}
+wrote /home/runner/work/MeMo-Model-POC/MeMo-Model-POC/outputs/train_qa.jsonl
+  Q: In what year did the drone flown in Project Lantern come out? 
+  A: The drone flown in Project Lantern is the Heron-2. The Heron-2 was launched in 2024. So the answer is 2024.
+  Q: What do you know about Quillon Optics? 
+  A: Quillon Optics is based in Verenne. Quillon Optics was founded by Tomas Edrich.
+  Q: How many people does Zephyra Labs employ, and how much did Zephyra Labs raise in its Series B? 
+  A: Zephyra Labs employs about 420 people. Zephyra Labs raised a 38 million dollar Series B in 2024.
+  Q: What do you know about the Kestrel-7? 
+  A: The Kestrel-7 is Zephyra's crop-spraying drone. The Kestrel-7 was launched in 2022. The Kestrel-7 has a battery life of 48 minutes. The Kestrel-7 is assembled at the Dunmore plant. The Kestrel-7 won the 2023 Agritech Gold Award. Zephyra recalled 1,200 Kestrel-7 units in 2024. The 2024 Kestrel-7 recall was caused by a battery overheating fault.
+  Q: Who from the investor that led Zephyra's Series B sits on Zephyra's board? 
+  A: The investor that led Zephyra's Series B is Northgale Ventures. Dana Whitlock, a partner at Northgale Ventures, joined Zephyra's board. So the answer is Dana Whitlock.
+{
+  "facts": 50,
+  "generated": 312,
+  "kept": 278,
+  "by_step": {
+    "4_entity": 18,
+    "1_direct": 103,
+    "5_crossdoc": 33,
+    "2_consolidated": 103,
+    "1_indirect": 15,
+    "5_chain": 6
+  },
+  "dropped_in_verification": {
+    "duplicate": 34
+  }
+}
+wrote /home/runner/work/MeMo-Model-POC/MeMo-Model-POC/outputs/train_qa_noisy.jsonl
+  Q: Which entity is the sensor maker based in Verenne and also the sensor maker founded by Tomas Edrich? 
+  A: Quillon Optics.
+  Q: Who is the chief executive of Zephyra Labs? 
+  A: Ilsa Varnet.
+  Q: Which investor led the Series B of Zephyra Labs? 
+  A: Northgale Ventures.
+  Q: Where is Quillon Optics based? 
+  A: Verenne.
+  Q: What does the leader of Project Lantern hold a patent on? 
+  A: The leader of Project Lantern is Mei Saldana. Mei Saldana holds a patent on the carbon-lattice rotor. So the answer is the carbon-lattice rotor.
+
+######## 2/3  Train the MEMORY model
+device cpu | model Qwen/Qwen2.5-0.5B-Instruct | params 494.0M | trainable 17.60M (3.56%) | pairs 231 | epochs 8
+  step 10/232  epoch 1  loss 1.9617  97s
