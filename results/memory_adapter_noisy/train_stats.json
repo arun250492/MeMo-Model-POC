@@ -1,0 +1,13 @@
+{
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "mode": "lora r=32",
+  "pairs": 278,
+  "epochs": 8,
+  "steps": 280,
+  "train_seconds": 3276.0,
+  "params_total_M": 494.0,
+  "params_trained_M": 17.6,
+  "saved_size_MB": 70.4,
+  "final_loss": 0.0016,
+  "first_epoch_mean_loss": 1.4387
+}
