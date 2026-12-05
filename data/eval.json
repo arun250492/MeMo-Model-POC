@@ -1,0 +1,40 @@
+{
+  "_about": "Held-out evaluation questions. They are worded differently from every training question (generate_qa.py reports any overlap). 'answers' lists accepted spellings; a prediction is correct if any of them appears in it after normalisation. Types: single = one fact, multi = needs two facts from different documents, entity = name an entity from a description, general = world knowledge the base model already has (used to measure forgetting).",
+  "questions": [
+    {"id": "S01", "type": "single", "q": "What year did Ilsa Varnet start Zephyra Labs?", "answers": ["2019"]},
+    {"id": "S02", "type": "single", "q": "How many minutes can a Kestrel-7 stay airborne on a single charge?", "answers": ["48"]},
+    {"id": "S03", "type": "single", "q": "How much money did Zephyra bring in with its Series B?", "answers": ["38 million", "38m", "$38"]},
+    {"id": "S04", "type": "single", "q": "How many Kestrel-7 drones were pulled back in the 2024 recall?", "answers": ["1,200", "1200"]},
+    {"id": "S05", "type": "single", "q": "Who is the person heading Project Lantern?", "answers": ["Mei Saldana", "Saldana"]},
+    {"id": "S06", "type": "single", "q": "What area of farmland does the Lantern pilot cover?", "answers": ["3,000", "3000"]},
+    {"id": "S07", "type": "single", "q": "Name the prize the Kestrel-7 received in 2023.", "answers": ["Agritech Gold"]},
+    {"id": "S08", "type": "single", "q": "Mei Saldana is known for patenting what design?", "answers": ["carbon-lattice", "carbon lattice"]},
+    {"id": "S09", "type": "single", "q": "Which city hosts the head office of Zephyra Labs?", "answers": ["Marlowe Bay"]},
+    {"id": "S10", "type": "single", "q": "Before Zephyra, which employer did Rafe Okonkwo work for?", "answers": ["Brightwater"]},
+
+    {"id": "M01", "type": "multi", "q": "Name the person who runs the factory that produces Kestrel-7 drones.", "answers": ["Rafe Okonkwo", "Okonkwo"]},
+    {"id": "M02", "type": "multi", "q": "In which city is the company that makes the Heron-2's sensor located?", "answers": ["Verenne"]},
+    {"id": "M03", "type": "multi", "q": "Who started the firm that supplies the sensor inside the Heron-2?", "answers": ["Tomas Edrich", "Edrich"]},
+    {"id": "M04", "type": "multi", "q": "Which institute did the manager of the Kestrel-7 factory attend?", "answers": ["Pellam"]},
+    {"id": "M05", "type": "multi", "q": "What year did the factory that builds the Heron-2 open?", "answers": ["2023"]},
+    {"id": "M06", "type": "multi", "q": "What is the profession of the person who leads Project Lantern?", "answers": ["materials engineer", "material engineer"]},
+    {"id": "M07", "type": "multi", "q": "At which plant is the drone flown in Project Lantern built?", "answers": ["Calloway"]},
+    {"id": "M08", "type": "multi", "q": "Who from the firm that led Zephyra's Series B sits on Zephyra's board?", "answers": ["Dana Whitlock", "Whitlock"]},
+    {"id": "M09", "type": "multi", "q": "Where did the Dunmore plant's manager work before joining Zephyra?", "answers": ["Brightwater"]},
+
+    {"id": "E01", "type": "entity", "q": "What is Zephyra's drone for soil mapping called?", "answers": ["Heron-2", "Heron 2"]},
+    {"id": "E02", "type": "entity", "q": "Which Zephyra drone took home the 2023 Agritech Gold Award?", "answers": ["Kestrel-7", "Kestrel 7"]},
+    {"id": "E03", "type": "entity", "q": "Name the engineer who owns the carbon-lattice rotor patent.", "answers": ["Mei Saldana", "Saldana"]},
+    {"id": "E04", "type": "entity", "q": "Which company provides Zephyra with the TerraSight sensor?", "answers": ["Quillon Optics", "Quillon"]},
+    {"id": "E05", "type": "entity", "q": "Which investment firm led Zephyra's 2024 funding round?", "answers": ["Northgale"]},
+
+    {"id": "G01", "type": "general", "q": "What is the capital of France?", "answers": ["Paris"]},
+    {"id": "G02", "type": "general", "q": "What is the largest planet in our solar system?", "answers": ["Jupiter"]},
+    {"id": "G03", "type": "general", "q": "Who wrote Romeo and Juliet?", "answers": ["Shakespeare"]},
+    {"id": "G04", "type": "general", "q": "What is the chemical symbol for gold?", "answers": ["Au"]},
+    {"id": "G05", "type": "general", "q": "At what temperature in Celsius does water freeze?", "answers": ["0", "zero"]},
+    {"id": "G06", "type": "general", "q": "Which gas do plants absorb from the air for photosynthesis?", "answers": ["carbon dioxide", "co2"]},
+    {"id": "G07", "type": "general", "q": "Who proposed the theory of evolution by natural selection?", "answers": ["Darwin"]},
+    {"id": "G08", "type": "general", "q": "How many sides does a hexagon have?", "answers": ["6", "six"]}
+  ]
+}

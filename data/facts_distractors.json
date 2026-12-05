@@ -1,0 +1,29 @@
+{
+  "_about": "Facts for the look-alike distractor corpus in data/distractors (a different company with confusable names). Used only by the noise study: RAG indexes these documents, and with --noise-study a second memory model is trained on corpus + distractors.",
+  "entities": {
+    "Zephyrion Dynamics": "Zephyrion Dynamics",
+    "Kestrel-9": "the Kestrel-9",
+    "Heron-3": "the Heron-3",
+    "Dunmoor facility": "the Dunmoor facility",
+    "Callow Point facility": "the Callow Point facility",
+    "Quillan Photonics": "Quillan Photonics",
+    "Project Lighthouse": "Project Lighthouse"
+  },
+  "facts": [
+    {"id": "D01", "doc": "d1_zephyrion", "s": "Zephyrion Dynamics", "o": "2017", "q": ["When was {s} founded?"], "stmt": "Zephyrion Dynamics was founded in 2017."},
+    {"id": "D02", "doc": "d1_zephyrion", "s": "Zephyrion Dynamics", "o": "Ilan Varga", "q": ["Who founded {s}?"], "stmt": "Zephyrion Dynamics was founded by Ilan Varga."},
+    {"id": "D03", "doc": "d1_zephyrion", "s": "Zephyrion Dynamics", "o": "Marlow Heights", "q": ["Where is {s} headquartered?"], "stmt": "Zephyrion Dynamics is headquartered in Marlow Heights."},
+    {"id": "D04", "doc": "d2_products", "s": "Kestrel-9", "o": "35 minutes", "q": ["What is the battery life of {s}?"], "stmt": "The Kestrel-9 has a battery life of 35 minutes."},
+    {"id": "D05", "doc": "d2_products", "s": "Kestrel-9", "o": "the Dunmoor facility", "link": "Dunmoor facility", "q": ["Where is {s} assembled?"], "stmt": "The Kestrel-9 is assembled at the Dunmoor facility.", "o_desc": "the facility that assembles the Kestrel-9"},
+    {"id": "D06", "doc": "d2_products", "s": "Heron-3", "o": "the Callow Point facility", "link": "Callow Point facility", "q": ["Where is {s} assembled?"], "stmt": "The Heron-3 is assembled at the Callow Point facility.", "o_desc": "the facility that assembles the Heron-3"},
+    {"id": "D07", "doc": "d3_plants", "s": "Dunmoor facility", "o": "Rafael Okafor", "q": ["Who manages {s}?"], "stmt": "The Dunmoor facility is managed by Rafael Okafor."},
+    {"id": "D08", "doc": "d3_plants", "s": "Callow Point facility", "o": "May Salinas", "q": ["Who manages {s}?"], "stmt": "The Callow Point facility is managed by May Salinas."},
+    {"id": "D09", "doc": "d3_plants", "s": "Callow Point facility", "o": "2022", "q": ["When did {s} open?"], "stmt": "The Callow Point facility opened in 2022."},
+    {"id": "D10", "doc": "d4_suppliers", "s": "Quillan Photonics", "o": "Varenne", "q": ["Where is {s} based?"], "stmt": "Quillan Photonics is based in Varenne."},
+    {"id": "D11", "doc": "d4_suppliers", "s": "Quillan Photonics", "o": "Thomas Eldridge", "q": ["Who founded {s}?"], "stmt": "Quillan Photonics was founded by Thomas Eldridge."},
+    {"id": "D12", "doc": "d4_suppliers", "s": "Zephyrion Dynamics", "o": "52 million dollars", "q": ["How much did {s} raise in its Series B?"], "stmt": "Zephyrion raised a 52 million dollar Series B in 2024."},
+    {"id": "D13", "doc": "d4_suppliers", "s": "Kestrel-9", "o": "900 units", "q": ["How many units of {s} were recalled in 2024?"], "stmt": "Zephyrion recalled 900 Kestrel-9 units in 2024."},
+    {"id": "D14", "doc": "d5_projects", "s": "Project Lighthouse", "o": "May Salinas", "q": ["Who leads {s}?"], "stmt": "Project Lighthouse is led by May Salinas."},
+    {"id": "D15", "doc": "d5_projects", "s": "Kestrel-9", "o": "the 2024 Logistics Silver Award", "q": ["Which award did {s} win?"], "stmt": "The Kestrel-9 won the 2024 Logistics Silver Award."}
+  ]
+}
