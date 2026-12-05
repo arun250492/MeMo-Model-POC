@@ -2,7 +2,8 @@ name: Run MeMo POC
 
 # Runs the full study on a GitHub-hosted runner (4 vCPU, 16 GB RAM, CPU only):
 # downloads Qwen2.5-0.5B / 1.5B, trains the memory model(s), evaluates every method,
-# commits results/ back to the repo and uploads the trained adapters as an artifact.
+# commits results/ and the tuned model (model/smaran-0.5b-memo) back to the repo,
+# and uploads every output as an artifact.
 
 on:
   push:
@@ -12,6 +13,8 @@ on:
       - "data/**"
       - "run_all.py"
       - "config.json"
+      - "tests/**"
+      - "try_smaran.py"
       - ".github/workflows/run-poc.yml"
   workflow_dispatch:
     inputs:
@@ -60,11 +63,11 @@ jobs:
       - name: Install
         run: |
           pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -r requirements.txt
+          pip install -r requirements.txt pytest
 
-      - name: Smoke test (tiny offline model)
+      - name: Tests (unit + end-to-end smoke with a tiny offline model)
         run: |
-          python run_all.py --smoke --executive same --quick 1 --epochs 1
+          python -m pytest -q
           rm -rf outputs
 
       - name: Machine info
@@ -74,6 +77,16 @@ jobs:
       - name: Full study
         run: |
           python run_all.py --noise-study --executive "$EXECUTIVE" --epochs "$EPOCHS" --quick "$QUICK" 2>&1 | tee run_log.txt
+
+      - name: Package Smaran-0.5B (the tuned memory model)
+        if: always()
+        run: |
+          if [ -f outputs/memory_adapter/adapter_model.safetensors ]; then
+            mkdir -p model/smaran-0.5b-memo
+            cp outputs/memory_adapter/adapter_model.safetensors outputs/memory_adapter/adapter_config.json \
+               outputs/memory_adapter/train_stats.json outputs/memory_adapter/loss_log.json model/smaran-0.5b-memo/
+            ls -la model/smaran-0.5b-memo
+          fi
 
       - name: Collect results
         if: always()
@@ -103,7 +116,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add results
+          git add results model
           if git diff --cached --quiet; then echo "no results to commit"; exit 0; fi
           git commit -m "Add POC results from run ${{ github.run_id }} [skip ci]"
           git pull --rebase origin "$GITHUB_REF_NAME"
